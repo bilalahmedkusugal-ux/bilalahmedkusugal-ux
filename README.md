@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there 👋 I'm Bilal Ahmed
 
-<!--
-**bilalahmedkusugal-ux/bilalahmedkusugal-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+Passionate Computer Science / Software Engineering student focused on Python, problem-solving, and real-world project development. I enjoy building practical solutions, improving technical skills, and growing toward becoming a skilled software engineer.
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- Python Development
+- Data Structures & Algorithms
+- Graph Theory
+- Software Engineering
+- Internship Preparation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Skills
+- Python
+- C++
+- Git & GitHub
+- Problem Solving
+- Technical Presentations
+
+## 🎯 Goals
+- Build strong software projects
+- Secure internship opportunities
+- Improve coding and placement skills
+- Grow as a Software Engineer
+
+## 📫 Connect With Me
+- LinkedIn: Add your LinkedIn link
+- GitHub: Add your GitHub profile link
+- Email: Add your professional email
+
+## ⚡ Fun Fact
+I believe consistency beats talent when talent stops working.
