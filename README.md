@@ -1,16 +1,18 @@
 # Hi there 👋 I'm Bilal Ahmed
 ## 🤝 Connect With Me
 
-- LinkedIn: [Your Name](https://linkedin.com/in/your-link)
-- GitHub: [Your GitHub](https://github.com/your-username)
-- Email: yourname@gmail.com
-- Portfolio: [My Portfolio](https://your-portfolio-link.com)
-- - LinkedIn: [Bilal Ahmed](https://linkedin.com/in/bilalahmed)
-- GitHub: [bilalahmed](https://github.com/bilalahmed)
-- Email: bilalahmed@gmail.com
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](your-link)
+## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](your-link)
+- LinkedIn: [Bilal Ahmed](https://www.linkedin.com/in/bilal-ahmed-kusugal-3455542a3)
+- GitHub: [Bilal Ahmed](https://github.com/bilalahmedkusugal-ux)
+
+---
+
+## 🔗 Professional Profiles
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bilal-ahmed-kusugal-3455542a3)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/bilalahmedkusugal-ux)
 
 ## 🚀 About Me
 Passionate Computer Science / Software Engineering student focused on Python, problem-solving, and real-world project development. I enjoy building practical solutions, improving technical skills, and growing toward becoming a skilled software engineer.
